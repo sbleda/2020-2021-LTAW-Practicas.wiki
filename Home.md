@@ -1,5 +1,11 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!
+# Welcome to the 2020-2021-LTAW-Practicas wiki!
 
-Prueba de edición...
+# **Indice**
 
-**Texto en negrita******
+# **CV**
+
+# **Descripción  técnica del equipo**
+
+# **Enlaces**
+
+# **Licencia**
