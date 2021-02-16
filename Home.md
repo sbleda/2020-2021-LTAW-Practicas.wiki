@@ -1,7 +1,10 @@
 # Welcome to the 2020-2021-LTAW-Practicas wiki!
 
 # **Indice**
-
+* [CV](#cv)
+* [Descripción  técnica del equipo](#descripci%C3%B3n--t%C3%A9cnica-del-equipo)
+* [Enlaces](#enlaces)
+* [Licencia](#licencia)
 # **CV**
 
 # **Descripción  técnica del equipo**
