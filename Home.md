@@ -1,5 +1,4 @@
-![](https://github.com/sbleda/2020-2021-LTAW-Practicas/blob/main/P0/Logo.jpeg)
-
+![](https://github.com/sbleda/2020-2021-LTAW-Practicas/blob/main/P0/LOGO.jpeg)
 # **Indice**
 * [CV](#cv)
 * [Descripción  técnica del equipo](#descripci%C3%B3n--t%C3%A9cnica-del-equipo)
