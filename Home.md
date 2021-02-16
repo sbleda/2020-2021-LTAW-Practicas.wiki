@@ -5,7 +5,28 @@
 * [Enlaces](#enlaces)
 * [Licencia](#licencia)
 # **CV**
-> hl
+### **Datos personales**
+* **Nombre:** Sandra Bleda Fernández
+* **Fecha de nacimiento:** 11/07/1999
+* **Lugar de residencia:** Madrid
+### **Formación academica**
+* Bachillerato de ciencias (2015-2017)
+* Grado en Ingeniería en sistemas audiovisuales y multimedia (2017-Actualidad)
+### **Habilidades**
+* Programación en:
+    * Python3
+    * Picky
+    * JS
+    * CSS
+    * HTML5
+    * RISC-V
+    * Matlab
+* Idiomas: 
+    * Castellano: nativo
+    * Inglés: B2 (certificado)
+    * Italiano: básico
+    * Francés: básico
+
 # **Descripción  técnica del equipo**
 ### Hardware
 * Portatil HP-Pavilion-Laptop-15-cs0xxx
