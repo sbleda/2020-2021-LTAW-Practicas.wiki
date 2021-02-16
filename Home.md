@@ -38,6 +38,7 @@
 * ubuntu 16.04 LTS
 * Visual Studio Code
 * Google Chrome
+* Logo Maker - Free Graphic Design & Logo Templates
 
 # **Enlaces**
 
