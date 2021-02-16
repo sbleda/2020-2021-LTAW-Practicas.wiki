@@ -5,7 +5,7 @@
 * [Enlaces](#enlaces)
 * [Licencia](#licencia)
 # **CV**
-
+> hl
 # **Descripción  técnica del equipo**
 ### Hardware
 * Portatil HP-Pavilion-Laptop-15-cs0xxx
