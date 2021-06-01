@@ -16,10 +16,6 @@
 * Programación en:
     * Python3
     * Picky
-    * JS
-    * CSS
-    * HTML5
-    * RISC-V
     * Matlab
 * Idiomas: 
     * Castellano: nativo
